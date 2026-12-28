@@ -61,6 +61,4 @@ Use Node.js 24 and npm. On Windows extract the ZIP and double-click Start-Window
 - Public GitHub: https://github.com/akaAkshat246/CloudWise
 - Video: [add accessible 2–3 minute link]
 
-## 8. Declaration
 
-This project is submitted as individual work for 25VA302. AI assistance (Antigravity / Codex) was used for code simplification, testing verification, deployment setup, and documentation formatting, while all requirements verification, configuration, and final submission checks were performed personally.
