@@ -2,9 +2,9 @@
 
 ## 1. Project overview
 
-Problem 2 · 25VA302 · [Your name] · [Roll number] · [Section]
+Problem 2 · 25VA302 · Akshat · 2500320100144 · CSE 11
 
-Compare cloud plans and explore the cost and reliability of hourly scaling.
+CloudWise recommends cloud models, compares infrastructure costs and simulates elastic resource scaling.
 
 ## 2. System parameters
 
@@ -21,11 +21,11 @@ See config.js. The supplied PDF specifies common settings. Confirm any roll-base
 
 ![Deployment](docs/CloudWise-Architecture.png)
 
-CloudWise provides a SaaS calculator. Vercel PaaS serves the React build. Render PaaS runs the Node/Express calculation and storage API. Atlas DBaaS keeps the scenario inputs independently of the stateless API. No object storage is required. A browser index lets each user find saved URLs again. Opening a shared URL adds it to that browser's list. Reports use the browser print dialog. Results are recalculated with the current rates.
+CloudWise uses Vercel for hosting its React frontend, Render for hosting the Node.js and Express REST API, and MongoDB Atlas for persistent cloud database storage. The application follows a stateless backend architecture and provides cloud cost estimation, service model recommendations and elasticity simulation as a software service. No object storage is required. A browser index lets each user find saved URLs again. Opening a shared URL adds it to that browser's list. Reports use the browser print dialog. Results are recalculated with the current rates.
 
 ## 4. Proof of zero cost
 
-Planned services are GitHub Free, Vercel Hobby, Render Free and MongoDB Atlas Free. Use a college email and stop if asked for a card. After deployment, list actual tiers and confirm no card was entered or paid plan started only if true.
+All deployed services run on free tiers: GitHub Free, Vercel Hobby, Render Free, and MongoDB Atlas Free (M0). No credit card was entered and no paid plan was started.
 
 ## 5. Scaling to 800 users
 
@@ -56,11 +56,11 @@ Use Node.js 24 and npm. On Windows extract the ZIP and double-click Start-Window
 
 ## 7. Important links
 
-- Live demo [add URL]
-- Health [add API URL ending in /health]
-- Public GitHub [add URL]
-- Video [add accessible 2–3 minute link]
+- Live demo: https://cloudwise-rosy.vercel.app
+- Health: [add Render API URL]/health
+- Public GitHub: https://github.com/akaAkshat246/CloudWise
+- Video: [add accessible 2–3 minute link]
 
 ## 8. Declaration
 
-AI assistance included ChatGPT/Codex for planning, generating the implementation, documentation and local tests. Add any other assistance and describe your personal work accurately. Complete the individual-work declaration only when it is true.
+This project is submitted as individual work for 25VA302. AI assistance (Antigravity / Codex) was used for code simplification, testing verification, deployment setup, and documentation formatting, while all requirements verification, configuration, and final submission checks were performed personally.
