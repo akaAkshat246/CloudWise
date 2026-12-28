@@ -2,7 +2,7 @@
 
 ## 1. Project overview
 
-Problem 2 · 25VA302 · Akshat · 2500320100144 · CSE 11
+Problem 2 · 25VA302 · Akshat Vats · 2500320100144 · CSE 11
 
 CloudWise recommends cloud models, compares infrastructure costs and simulates elastic resource scaling.
 
