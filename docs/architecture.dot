@@ -1,0 +1,14 @@
+digraph cw {
+ graph [bgcolor="#F4F8F5",pad=.45,ranksep=.45,nodesep=.4,dpi=165,label="CloudWise   /   Deployment architecture\n ",labelloc=t,fontname="DejaVu Sans Bold",fontsize=21,fontcolor="#153D34"]
+ node [shape=box,style="rounded,filled",fillcolor="white",color="#B2CFC1",fontname="DejaVu Sans",fontsize=12,fontcolor="#173B30",margin=".28,.18"]
+ edge [color="#337E65",fontname="DejaVu Sans",fontsize=10,fontcolor="#375C50",arrowsize=.7]
+ v [label="Vercel  ·  PaaS\nStatic React build + scenario routes"]
+ u [label="Browser  ·  CloudWise SaaS\nWorkload editor, charts, print report\nLocal index of saved links",fillcolor="#D8F4DE"]
+ a [label="Render  ·  PaaS\nStateless Node.js + Express API\n/health    /api/estimate    /api/scenarios",fillcolor="#134137",fontcolor="white"]
+ d [label="MongoDB Atlas  ·  DBaaS\nScenario inputs by random ID\nPersistent across redeployments"]
+ e [label="Shared JavaScript engine\nABES pricing, rules, scaling\nNo real servers provisioned"]
+ v->u [label="   HTTPS   /   HTML, CSS, JS"]
+ u->a [label="   HTTPS   /   JSON",dir=both]
+ a->d [label="   Save and retrieve",dir=both]
+ a->e [label="   Estimate"]
+}
