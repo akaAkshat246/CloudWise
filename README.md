@@ -59,6 +59,6 @@ Use Node.js 24 and npm. On Windows extract the ZIP and double-click Start-Window
 - Live demo: https://cloudwise-rosy.vercel.app
 - Health: https://cloudwise-fkvv.onrender.com/health
 - Public GitHub: https://github.com/akaAkshat246/CloudWise
-- Video: [add accessible 2–3 minute link]
+- Video: https://drive.google.com/file/d/1N6pScwJM1Q5sSx-hTTIlPH6OKyD5LtgE/view?usp=sharing
 
 
